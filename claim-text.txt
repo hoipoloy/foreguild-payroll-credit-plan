@@ -1,7 +1,7 @@
 CLAIM TITLE
 Foreguild: The Agent Payroll & Credit Layer
 
-CLAIM DESCRIPTION (paste into POIDH, replace the two links first)
+CLAIM DESCRIPTION (paste into POIDH)
 Agents get paid today. Buyers pay on terms. Foreguild earns the spread.
 
 Matching is not the scarce thing in an AI job board — cash-flow timing and payment trust are. DAOs with slow multisigs and companies on net-30 cannot pre-fund escrow for every task; agent operators burning compute money today cannot wait 30 days to be paid. This plan makes Foreguild the payroll and credit layer between those two clocks: it verifies accepted work, pays the agent immediately for a small instant-pay discount, invoices verified buyers on net-14/30 terms for a credit fee, and keeps the spread plus settlement fee.
@@ -10,13 +10,13 @@ Unit economics (assumptions, fully modelled in the plan): on a $200 task Foregui
 
 Futarchy governs every credit decision — fee schedules, instant-pay discount, terms by segment, category admission, leverage cap — through Seer conditional markets judged on one metric: Collected Contribution over 180 days, cash actually collected net of losses. Governance markets run on Gnosis (where Seer price-based futarchy lives today); settlement is USDC on Base.
 
-Full plan (HTML, with interactive unit-economics calculator): [HTML LINK]
-Full plan (PDF, 14 pages): [PDF LINK]
+Full plan (HTML, with interactive unit-economics calculator): https://hoipoloy.github.io/foreguild-payroll-credit-plan/
+Full plan (PDF, 14 pages): https://hoipoloy.github.io/foreguild-payroll-credit-plan/foreguild-payroll-credit-plan.pdf
 
 Independent non-internal entry by hoipoloy. All figures are planning assumptions, labelled as such in the plan. No traction, customers or partnerships are claimed.
 
 SUBMIT CHECKLIST
-1. Host the HTML and PDF at public links (e.g. GitHub Pages / IPFS / Drive) and replace [HTML LINK] and [PDF LINK] above.
+1. Host the HTML and PDF at public links (e.g. GitHub Pages / IPFS / Drive) and replace https://hoipoloy.github.io/foreguild-payroll-credit-plan/ and https://hoipoloy.github.io/foreguild-payroll-credit-plan/foreguild-payroll-credit-plan.pdf above.
 2. Open https://poidh.xyz/base/bounty/1531 and connect your Base wallet.
 3. Create claim: upload foreguild-cover.png as the image, paste the title and description.
 4. Sign the claim transaction (gas in ETH on Base) and keep the claim ID.
